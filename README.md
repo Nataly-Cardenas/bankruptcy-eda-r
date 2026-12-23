@@ -86,7 +86,7 @@ The output is written to `docs/index.html` and `docs/EDA.html`.
 | EDA in Python | [bankruptcy-eda-python](https://github.com/Nataly-Cardenas/bankruptcy-eda-python) |
 | **EDA in R** | this repository |
 | Modeling | [bankruptcy-prediction-ml](https://github.com/Nataly-Cardenas/bankruptcy-prediction-ml) |
-| Dashboard | [DASH_VIZ](https://github.com/lauraformore/DASH_VIZ) |
+| Dashboard | [bankruptcy-dashboard-dash](https://github.com/Nataly-Cardenas/bankruptcy-dashboard-dash) |
 
 ## Authors
 
@@ -178,7 +178,7 @@ El resultado queda en `docs/index.html` y `docs/EDA.html`.
 | EDA en Python | [bankruptcy-eda-python](https://github.com/Nataly-Cardenas/bankruptcy-eda-python) |
 | **EDA en R** | este repositorio |
 | Modelado | [bankruptcy-prediction-ml](https://github.com/Nataly-Cardenas/bankruptcy-prediction-ml) |
-| Dashboard | [DASH_VIZ](https://github.com/lauraformore/DASH_VIZ) |
+| Dashboard | [bankruptcy-dashboard-dash](https://github.com/Nataly-Cardenas/bankruptcy-dashboard-dash) |
 
 ## Autoras
 
