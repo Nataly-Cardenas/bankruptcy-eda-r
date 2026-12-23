@@ -157,7 +157,7 @@ Integración de los principales resultados en una herramienta interactiva de vis
 
 ### Repositorio del proyecto
 
-* [GitHub — BancarrotaEmpresarial_VIZ](https://github.com/lauraformore/BancarrotaEmpresarial_VIZ)
+* [GitHub — BancarrotaEmpresarial_VIZ](https://github.com/Nataly-Cardenas/bankruptcy-eda-python)
 
 ## Consideraciones metodológicas
 

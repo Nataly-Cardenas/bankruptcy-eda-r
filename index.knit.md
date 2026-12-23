@@ -85,7 +85,7 @@ Este proyecto desarrolla un análisis integral del riesgo de insolvencia empresa
 >
 > **Repositorio del proyecto**
 >
-> - [GitHub](https://github.com/lauraformore/BancarrotaEmpresarial_VIZ)
+> - [GitHub](https://github.com/Nataly-Cardenas/bankruptcy-eda-python)
 
 ---
 

@@ -129,6 +129,6 @@ Conjunto de datos
 
 Repositorio del proyecto
 
-- [GitHub](https://github.com/lauraformore/BancarrotaEmpresarial_R)
+- [GitHub](https://github.com/Nataly-Cardenas/bankruptcy-eda-r)
 
 </div>
