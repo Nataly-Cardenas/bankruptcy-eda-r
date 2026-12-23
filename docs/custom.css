@@ -1,0 +1,87 @@
+/* Bookdown aligned with the Jupyter Book presentation. */
+:root {--brand-primary:#032451;--brand-accent:#3D4D65;--brand-risk:#CE2F25;--surface:#fff;--border:#dce2e9;}
+.book, .book.font-family-1, body {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:#3d4d65; font-size:16px; line-height:1.65;}
+.book .book-body .page-wrapper .page-inner {max-width:1060px; padding:28px 44px 48px;}
+.book .book-body .page-wrapper .page-inner section.normal {font-family:inherit; font-size:16px; line-height:1.65; color:#3d4d65;}
+.book .book-body .page-wrapper .page-inner section.normal h1,
+.book .book-body .page-wrapper .page-inner section.normal h2,
+.book .book-body .page-wrapper .page-inner section.normal h3,
+.book .book-body .page-wrapper .page-inner section.normal h4 {font-family:inherit; color:#032451; font-weight:600; line-height:1.3; border:0; font-style:normal;}
+.book .book-body .page-wrapper .page-inner section.normal h1 {font-size:32px; margin:24px 0 16px;}
+.book .book-body .page-wrapper .page-inner section.normal h2 {font-size:26px; margin-top:32px;}
+.book .book-body .page-wrapper .page-inner section.normal h3 {font-size:21px; margin-top:26px;}
+.book .book-body .page-wrapper .page-inner section.normal h4 {font-size:18px;}
+.book p {text-align:left;}
+.book a {color:#1766a3; text-decoration:none;}
+.book a:hover {text-decoration:underline;}
+.book .book-summary {background:#f7f8fa; border-right:1px solid #dce2e9; font-family:inherit;}
+.book .book-summary ul.summary li a {color:#3d4d65;}
+.book .book-summary ul.summary li.active>a {color:#1766a3; border-left:3px solid #1766a3; background:#eef3f7;}
+.book .book-body .book-header {background:#fff; border-bottom:1px solid #eef1f4;}
+.book blockquote {background:#f5f8fb; border-left:4px solid #1766a3; border-radius:4px; color:#3d4d65; padding:12px 16px; font-style:normal;}
+.book pre {background:#f5f7fa; border:1px solid #dce2e9; border-radius:6px; padding:14px; font:13px/1.55 Consolas,monospace; overflow-x:auto;}
+.book code {font-family:Consolas,monospace; font-size:.9em;}
+.book :not(pre)>code {background:#f0f3f6; color:#3d4d65; padding:2px 4px; border-radius:3px;}
+.book img {max-width:100%; height:auto; border:0; box-shadow:none;}
+.book .report-table-wrap table.report-table {max-width:none; margin:0; border:0; width:100%; font-size:14px;}
+.book table.report-table thead th {background:#032451; color:#fff; border:0; padding:10px 14px; text-align:left;}
+.book table.report-table tbody td {border:0; border-bottom:1px solid #e9edf2; padding:9px 14px;}
+.book table.report-table tbody tr:nth-child(2n) {background:#f5f8fb;}
+.report-grid {display:grid; gap:18px; margin:20px 0;}
+.report-grid-3 {grid-template-columns:repeat(3,minmax(0,1fr));}
+.report-grid-2, .report-plot-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+.report-card {border:1px solid #dce2e9; border-radius:6px; padding:16px; background:#fff; box-shadow:0 2px 6px #0324510a;}
+.report-card-title {font-size:16px; font-weight:600; color:#032451; margin-bottom:10px;}
+.report-card p:last-child {margin-bottom:0;}
+.report-seealso {border-left:4px solid #1766a3; border-radius:4px; padding:16px; background:#f5f8fb;}
+.report-plot-grid {margin-top:10px;}
+@media(max-width:760px){.book .book-body .page-wrapper .page-inner{padding:20px;} .report-grid-3,.report-grid-2,.report-plot-grid{grid-template-columns:1fr;}}
+
+
+/* Consulta progresiva, teclado y pantallas pequeñas */
+details.report-details, details.var-details {margin: .8rem 0; border:1px solid #dce2e9; border-radius:8px; background:#fff;}
+details > summary {cursor:pointer; padding:12px 16px; color:#032451; background:#fdf9f5; font-weight:600;}
+details > summary:focus-visible {outline:3px solid #fe8005; outline-offset:2px;}
+.report-body {padding:14px; overflow-x:auto;}
+.report-body pre {white-space:pre-wrap; overflow-wrap:anywhere;}
+p b, p strong, li b, li strong {font-weight:400;}
+img {max-width:100%; height:auto;}
+@media(max-width:640px){.report-body{padding:8px;} summary{overflow-wrap:anywhere;}}
+
+/* Salidas breves visibles; desplazamiento solo dentro de tablas extensas. */
+.report-table-wrap {max-width:100%; overflow-x:auto; margin:1rem 0 1.5rem; border:1px solid #dce2e9; border-radius:8px; background:#fff;}
+.report-table-wrap table.report-table {margin:0; width:100%; border-collapse:collapse; font:14px/1.55 "Segoe UI",sans-serif; color:#3d4d65;}
+table.report-table caption {caption-side:top; text-align:left; padding:12px 16px; color:#032451; font-size:15px; font-weight:600; background:#fdf9f5;}
+table.report-table thead th {background:#032451; color:white; text-align:left; padding:10px 14px; white-space:nowrap;}
+table.report-table tbody td, table.report-table tbody th {padding:9px 14px; text-align:left; border-bottom:1px solid #e9edf2; vertical-align:top;}
+table.report-table tbody tr:nth-child(even) {background:#f5f8fb;}
+table.report-table tbody tr:hover {background:#fff2e5;}
+.report-table-scroll {overflow-y:auto;}
+.report-table-scroll thead th {position:sticky; top:0; z-index:1;}
+.report-output-title {color:#032451; font-size:15px; margin-top:1.2rem;}
+@media(max-width:640px){.report-table-wrap table.report-table{font-size:12px;} table.report-table tbody td,table.report-table thead th{padding:8px;}}
+
+/* Navegación del libro a la izquierda y contenido de la página a la derecha. */
+.book .book-summary ul.summary li.chapter>ul {display:none;}
+.book .book-summary ul.summary li.report-current-page>a {color:#1766a3; border-left:3px solid #1766a3; background:#eef3f7;}
+.report-page-toc {display:none;}
+@media(min-width:992px){.book .book-summary{width:250px;} .book.with-summary .book-body{left:250px;}}
+@media(min-width:1200px){
+  .book .book-body .page-wrapper{padding-right:230px;}
+  .report-page-toc{display:block;position:fixed;right:0;top:50px;width:225px;max-height:calc(100vh - 50px);overflow:auto;padding:18px 14px;border-left:1px solid #e3e8ed;background:#fff;font:13px/1.6 "Segoe UI",sans-serif;z-index:10;}
+  .report-toc-title{font-weight:600;color:#3d4d65;margin-bottom:12px;}
+  .report-page-toc ul{padding:0;margin:0;list-style:none;}
+  .report-page-toc a{display:block;padding:5px 8px;color:#3d4d65;text-decoration:none;border-left:2px solid transparent;}
+  .report-page-toc .report-toc-subsection a{padding-left:20px;font-size:12px;}
+  .report-page-toc .report-toc-active a{color:#1766a3;border-left-color:#1766a3;}
+  .report-page-toc a:focus-visible{outline:3px solid #fe8005;}
+}
+
+.book #index > h1 {display:none;}
+
+.book .book-body .page-wrapper .page-inner section.normal pre {font:13px/1.55 Consolas,monospace;}
+
+/* Galería de 5.1: una lista desplazable de consultas por variable. */
+.report-variable-gallery {max-height:640px; overflow-y:auto; overflow-x:hidden; border:1px solid #dce2e9; border-radius:8px; padding:14px; background:#fafbfc; scrollbar-gutter:stable;}
+.report-variable-gallery:focus-visible {outline:3px solid #fe8005; outline-offset:2px;}
+.report-variable-gallery .var-details:last-child {margin-bottom:0;}
