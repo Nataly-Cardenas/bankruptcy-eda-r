@@ -22,8 +22,7 @@ Digital book written in **R with Bookdown** on what sets bankrupt companies apar
 
 *The book is in Spanish.*
 
-> [!NOTE]
-> This is the R edition of the [EDA in Python](https://github.com/Nataly-Cardenas/bankruptcy-eda-python). It follows the same structure, but each language makes its own data split, so the figures vary slightly.
+> **Note:** This is the R edition of the [EDA in Python](https://github.com/Nataly-Cardenas/bankruptcy-eda-python). It follows the same structure, but each language makes its own data split, so the figures vary slightly.
 
 ## Main findings
 
@@ -115,8 +114,7 @@ Department of Mathematics, Physics and Data Science, Universidad del Norte. Cour
 
 Libro digital en **R con Bookdown** que busca qué distingue a las empresas que quiebran a partir de sus estados financieros. Usa el dataset *Taiwanese Bankruptcy Prediction*: 6.819 empresas de la Bolsa de Taiwán (1999–2009) y 95 ratios financieros.
 
-> [!NOTE]
-> Es la edición en R del [EDA en Python](https://github.com/Nataly-Cardenas/bankruptcy-eda-python). Sigue la misma organización, pero cada lenguaje hace su propia división de los datos, así que las cifras varían un poco.
+> **Nota:** Es la edición en R del [EDA en Python](https://github.com/Nataly-Cardenas/bankruptcy-eda-python). Sigue la misma organización, pero cada lenguaje hace su propia división de los datos, así que las cifras varían un poco.
 
 ## Hallazgos principales
 
